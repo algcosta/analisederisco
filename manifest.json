@@ -1,0 +1,16 @@
+{
+  "name": "ARO Profissional - Avaliação de Risco Operacional",
+  "short_name": "ARO Profissional",
+  "description": "Aplicativo de campo para avaliação de risco operacional com matriz de decisão, assinatura digital e geração de PDF.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f9",
+  "theme_color": "#0f4c81",
+  "orientation": "portrait",
+  "lang": "pt-BR",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
